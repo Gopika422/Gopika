@@ -51,17 +51,5 @@ I'm **[`Gopika`]**, an aspiring IT professional passionate about Software Develo
 
 ---
 
-</div>
-
----
-
-<h2 id="Projects" align=''> Projects </h2>
-
-
-| **Project**      | **Description**                                                                                  |
-|-------------------|--------------------------------------------------------------------------------------------------|
-| **[Project 1](https://github.com/)**    | Short Description |
-| **[Project 2](https://github.com/)**    | Short Description |
-| **[Project 3](https://github.com/)**    | Short Description | 
 
 ---
